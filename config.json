@@ -1,0 +1,6 @@
+{
+  "record_count": 75000,
+  "database_url": "sqlite:///finance.db",
+  "api_urls": ["https://jsonplaceholder.typicode.com/posts/1", "https://jsonplaceholder.typicode.com/posts/2", "https://jsonplaceholder.typicode.com/posts/3"],
+  "timeout": 10
+}
